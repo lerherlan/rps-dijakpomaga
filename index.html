@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DijakPomaga – Lan Lerher, RPS</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+<style>
+  .glava { text-align: center; padding: 2.5rem 1rem 1.5rem; }
+  .glava h1 { margin-bottom: .3rem; font-size: 2.6rem; }
+  .persona { display: grid; grid-template-columns: 240px 1fr; gap: 2rem; align-items: start; }
+  .persona img { border-radius: 12px; width: 100%; }
+  @media (max-width: 700px) { .persona { grid-template-columns: 1fr; } }
+  blockquote { font-style: italic; }
+  footer.noga { text-align: center; font-size: .85rem; padding: 2rem 0; }
+</style>
+</head>
+<body>
+<main class="container">
+
+  <section class="glava">
+    <small>Razvoj produktov in storitev (RPS) · skupinski projekt · 2. D, SERŠ Maribor</small>
+    <h1>DijakPomaga</h1>
+    <p>Spletna platforma, na kateri dijaki prosijo za pomoč pri učenju ali pomagajo sošolcem.</p>
+    <small>Skupina: Marko Laptuš, Timotej Pučko, Lan Lerher</small>
+  </section>
+
+  <article>
+    <h2>Opis projekta</h2>
+    <p>Ko se pri domači nalogi ali učenju za test zatakne, profesorja običajno ni pri roki. Večina dijakov takrat vpraša v razredni skupini na Discordu, kjer pa vprašanje hitro prekrijejo druga sporočila in odgovor pride pozno ali pa sploh ne. Na šoli je hkrati veliko dijakov, ki določeno snov dobro razumejo in bi radi pomagali, vendar ne vedo, kdo pomoč potrebuje.</p>
+    <p><strong>DijakPomaga</strong> poveže oboje. Dijak objavi kratko prošnjo, v kateri napiše predmet in kaj mu ni jasno, ostali pa vidijo seznam odprtih prošenj in se s klikom na »Pomagam« javijo. Prošnje je mogoče filtrirati po predmetu in letniku, zato hitro najdeš tiste, pri katerih res lahko pomagaš.</p>
+    <p>V prvi verziji (MVP) bosta delovali dve funkciji: objava prošnje in odziv nanjo. Vse ostalo, na primer klepet ali ocene tutorjev, smo prestavili v fazo 2.0.</p>
+  </article>
+
+  <article>
+    <h2>Persona</h2>
+    <div class="persona">
+      <figure>
+        <img src="persona.jpg" alt="Persona Marko Novak">
+        <figcaption><small>Slika persone, izdelana z AI orodjem</small></figcaption>
+      </figure>
+      <div>
+        <h3>Marko Novak, 18 let</h3>
+        <p><mark>Dijak, ki pomoč išče in jo tudi ponuja</mark></p>
+        <blockquote>»Včasih potrebujem samo nekoga, ki mi snov razloži po domače, pri programiranju pa bi z veseljem pomagal drugim.«</blockquote>
+        <ul>
+          <li><strong>Šola:</strong> 3. letnik, tehnik računalništva, SERŠ Maribor</li>
+          <li><strong>Računalniška pismenost:</strong> visoka (HTML, CSS, JavaScript, osnove PHP in MySQL)</li>
+          <li><strong>Orodja:</strong> VS Code, GitHub, Discord, spletna učilnica</li>
+        </ul>
+      </div>
+    </div>
+    <p>Marku gre programiranje zelo dobro, pri matematiki in fiziki pa se pri težjih nalogah pogosto zatakne. Pomoč išče na Discordu, vendar je tam vse nepregledno in odgovor pogosto dobi šele po testu. Rad bi tudi sam pomagal sošolcem, a ne ve, kdo pomoč sploh potrebuje. Pri učenju je najbolj motiviran, ko lahko snov komu razloži, saj jo tako še sam bolje utrdi.</p>
+    <div class="grid">
+      <div>
+        <h4>Cilji</h4>
+        <ul>
+          <li>hitro najti nekoga, ki mu razloži snov,</li>
+          <li>pomagati sošolcem pri programiranju,</li>
+          <li>najti sošolce za skupno učenje.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Frustracije</h4>
+        <ul>
+          <li>vprašanja na Discordu se izgubijo,</li>
+          <li>ne ve, kdo na šoli zna določeno snov,</li>
+          <li>ni enega mesta za pomoč med dijaki.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article>
+    <h2>Projektna listina</h2>
+    <p>Projektno listino smo izpolnili skupaj kot ekipa po šolskem obrazcu. Spodaj je povzetek, celotna listina pa je v Word dokumentu <a href="Lerher_Lan_2D_RPS_projektna_listina.docx">projektna listina (.docx)</a>.</p>
+
+    <h3>Problem in cilj MVP</h3>
+    <p>Dijaki ob težavah pri učenju pomoč iščejo na Discordu ali v zasebnih sporočilih, kjer se vprašanja izgubijo, in ne vedo, kdo na šoli zna določeno snov. <strong>Cilj MVP:</strong> spletna aplikacija, v kateri dijak prek obrazca objavi prošnjo za pomoč pri predmetu, drugi pa na seznamu vidijo odprte prošnje in se nanje odzovejo z gumbom »Pomagam«.</p>
+
+    <h3>Vloge v ekipi</h3>
+    <table>
+      <thead><tr><th>Vloga</th><th>Član</th><th>GitHub</th><th>Zadolžitve</th></tr></thead>
+      <tbody>
+        <tr><td>Vodja ekipe &amp; Backend</td><td>Marko Laptuš</td><td>@LovkarDijak</td><td>PHP logika, usklajevanje dela</td></tr>
+        <tr><td>Frontend</td><td>Timotej Pučko</td><td>–</td><td>HTML5 vmesnik s Pico.css</td></tr>
+        <tr><td>Skrbnik baze &amp; cPanel</td><td>Marko Laptuš</td><td>@LovkarDijak</td><td>tabele v MariaDB, namestitev na strežnik</td></tr>
+        <tr><td>Testiravec &amp; Dokumentalist</td><td>Lan Lerher</td><td>@lerherlan</td><td>GitHub Projects (Kanban), testiranje, README</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Zemljevid empatije</h3>
+    <table>
+      <thead><tr><th>Kvadrant</th><th>Persona Marko</th></tr></thead>
+      <tbody>
+        <tr><td><strong>REČE</strong></td><td>»A kdo zna rešiti to nalogo iz fizike? Jaz lahko komu pomagam pri programiranju.«</td></tr>
+        <tr><td><strong>DELA</strong></td><td>Piše v razredno skupino na Discordu, med odmori sprašuje sošolce in išče razlage na YouTubu.</td></tr>
+        <tr><td><strong>MISLI</strong></td><td>»Kaj, če bo moje vprašanje izpadlo neumno?«</td></tr>
+        <tr><td><strong>ČUTI</strong></td><td>Stres pred testom, ko nima koga vprašati, in olajšanje, ko mu sošolec snov hitro razloži.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="grid">
+      <div>
+        <h3>V obsegu MVP</h3>
+        <ul>
+          <li><strong>Objava prošnje:</strong> HTML obrazec → PHP validacija → INSERT INTO prosnje (ime, razred, predmet, opis, kontakt).</li>
+          <li><strong>Pregled in odziv:</strong> SELECT → kartice s Pico.css, filter po predmetu, gumb »Pomagam« nastavi status »v teku«.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Izven obsega (faza 2.0)</h3>
+        <ul>
+          <li>prijava s šolskim računom in profili,</li>
+          <li>klepet v živo med dijakoma,</li>
+          <li>ocene in točke za tutorje,</li>
+          <li>obvestila po e-pošti in na telefon,</li>
+          <li>mobilna aplikacija in koledar terminov.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Tehnološki sklad</h3>
+    <p>github.dev v brskalniku · PHP 8 + MariaDB na šolskem cPanelu · Pico.css prek CDN · Git + GitHub · GitHub Projects (Kanban). Skupni strošek orodij: <strong>0 €</strong>.</p>
+  </article>
+
+</main>
+<footer class="noga">Spletno predstavitev pripravil Lan Lerher, 2. D · RPS, šolsko leto 2026/27</footer>
+</body>
+</html>
